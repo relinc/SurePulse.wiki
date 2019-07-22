@@ -8,7 +8,7 @@ __Bar Setup__
 - [ ] Test unit conversions
 
 __Compression Sample__ 
-- [ ] Create sample using example data: [example data](http://www.relinc.com/surepulse/data/3_Compression_Sample_Data-2016-02-15.zip)
+- [ ] Create 3 samples using example data: [example data](http://www.relinc.com/surepulse/data/3_Compression_Sample_Data-2016-02-15.zip). Consult the [Youtube Videos](https://www.youtube.com/watch?v=sgcpSif-VFY&list=PLeFdq4ZC_eAttrgIYoYX5FIPbQCaKxPBn) if needed
 - [ ] Analyze sample
 
 __Tension Rectangular Sample__
