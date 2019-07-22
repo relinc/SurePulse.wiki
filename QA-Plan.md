@@ -7,7 +7,7 @@ __Compression Sample__
 - [ ] Create 3 samples using example data: . Consult the [Youtube Videos](https://www.youtube.com/watch?v=sgcpSif-VFY&list=PLeFdq4ZC_eAttrgIYoYX5FIPbQCaKxPBn) if needed
 - [ ] Use the zero modifier, as the data has an offset
 - [ ] Analyze sample. Validate that you get these results:
-![image](https://user-images.githubusercontent.com/7853605/61649439-7e390180-ac7f-11e9-8ee4-27e64d2fe1de.png)
+![image](https://user-images.githubusercontent.com/7853605/61649965-93faf680-ac80-11e9-93e2-b928b10139c1.png)
 
 
 __Tension Rectangular Sample__
