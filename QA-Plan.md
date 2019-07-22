@@ -8,7 +8,12 @@ __Compression Sample__
 - [ ] Use the zero modifier, as the data has an offset
 - [ ] Analyze sample. Validate that you get these results:
 ![image](https://user-images.githubusercontent.com/7853605/61649965-93faf680-ac80-11e9-93e2-b928b10139c1.png)
-
+- [ ] Try out features of the viewer
+  - [ ] Temp trim
+  - [ ] global filters
+  - [ ] Units
+  - [ ] Region of interest
+- [ ] Export data to excel __This is a critical feature. Important to test__.
 
 __Tension Rectangular Sample__
 - [ ] Create sample with images
