@@ -13,7 +13,7 @@ __Compression Sample__
   - [ ] global filters
   - [ ] Units
   - [ ] Region of interest
-- [ ] Export data to excel __This is a critical feature. Important to test__.
+- [ ] Export data to excel __This is a critical feature. Important to test__. You must be on a Windows machine to export to excel
 
 __Tension Rectangular Sample__
 - [ ] Create sample with images
