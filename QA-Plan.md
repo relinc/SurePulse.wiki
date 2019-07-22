@@ -1,3 +1,5 @@
+To execute the QA Plan, copy this markdown into a new issue, and then check the check boxes as the tasks are complete.
+
 __Bar Setup__
 - [ ] Create
 - [ ] Retrieve
