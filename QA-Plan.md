@@ -1,4 +1,4 @@
-To execute the QA Plan, copy this markdown into a new issue, and then check the check boxes as the tasks are complete.
+To execute the QA Plan, copy this markdown into a new issue (titled "QA Plan YYYY-MM-DD"), and then check the check boxes as the tasks are complete.
 
 __Bar Setup__
 - [ ] Create bar setup using example data: [example data](http://www.relinc.com/surepulse/data/Demo_Calibration_Files-2016-02-15.zip)
