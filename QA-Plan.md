@@ -5,6 +5,7 @@ __Compression Sample__
 - [ ] Create bar setup
 - [ ] Validate bar setup is saved to disk (exit bar setup screen and re-open)
 - [ ] Create 3 samples using example data: . Consult the [Youtube Videos](https://www.youtube.com/watch?v=sgcpSif-VFY&list=PLeFdq4ZC_eAttrgIYoYX5FIPbQCaKxPBn) if needed
+- [ ] Use the zero modifier, as the data has an offset
 - [ ] Analyze sample
 
 __Tension Rectangular Sample__
